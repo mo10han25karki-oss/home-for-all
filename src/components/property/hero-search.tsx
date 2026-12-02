@@ -43,13 +43,13 @@ export function HeroSearch() {
       className="grid gap-2 rounded-2xl bg-background p-3 text-foreground shadow-xl sm:grid-cols-[1fr_auto_auto_auto] sm:items-center"
     >
       <label htmlFor="hero-search" className="sr-only">
-        City, district or address
+        City, province or address
       </label>
       <Input
         id="hero-search"
         value={search}
         onChange={(event) => setSearch(event.target.value)}
-        placeholder="City, district or address (e.g. Lalitpur)"
+        placeholder="City, province or address (e.g. Phuket)"
         className="h-10"
       />
       <SimpleSelect

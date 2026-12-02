@@ -147,7 +147,7 @@ export function PropertyForm({
               inputMode="decimal"
               min={0}
               step="any"
-              description="1 aana ≈ 31.8 m², 1 ropani ≈ 508.7 m²"
+              description="1 sq. wah = 4 m², 1 ngan = 400 m², 1 rai = 1,600 m²"
               error={errors.areaSqm?.message}
               {...form.register("areaSqm", { valueAsNumber: true })}
             />
@@ -182,10 +182,10 @@ export function PropertyForm({
       <FieldSet>
         <FieldLegend>Location</FieldLegend>
         <FieldGroup>
-          <TextField id="address" label="Address" placeholder="Street, tole, ward" error={errors.address?.message} {...form.register("address")} />
+          <TextField id="address" label="Address" placeholder="Street, soi, subdistrict" error={errors.address?.message} {...form.register("address")} />
           <div className="grid gap-4 sm:grid-cols-2">
-            <TextField id="city" label="City" placeholder="e.g. Lalitpur" error={errors.city?.message} {...form.register("city")} />
-            <TextField id="district" label="District" placeholder="e.g. Lalitpur" error={errors.district?.message} {...form.register("district")} />
+            <TextField id="city" label="City" placeholder="e.g. Chiang Mai" error={errors.city?.message} {...form.register("city")} />
+            <TextField id="district" label="Province" placeholder="e.g. Chiang Mai" error={errors.district?.message} {...form.register("district")} />
           </div>
         </FieldGroup>
       </FieldSet>

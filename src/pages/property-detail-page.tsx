@@ -86,7 +86,7 @@ function PropertyDetail({ property }: { property: PropertyWithDetails }) {
         ]
       : []),
     { label: "Area", value: formatArea(property.areaSqm) },
-    { label: "District", value: property.district },
+    { label: "Province", value: property.district },
   ]
 
   return (

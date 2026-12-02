@@ -42,7 +42,7 @@ export interface Database {
   favorites: Favorite[]
 }
 
-export const DB_STORAGE_KEY = "hfa-db-v2"
+export const DB_STORAGE_KEY = "hfa-db-v3"
 
 const TABLES: (keyof Database)[] = [
   "profiles",

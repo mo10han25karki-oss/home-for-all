@@ -7,7 +7,7 @@ import { safeRedirect } from "./safe-redirect"
 
 describe("filter URL params", () => {
   it("round-trips valid filters and drops defaults", () => {
-    const filters = { search: "patan", propertyType: "house" as const, minPrice: 100, sort: "price_asc" as const, page: 2 }
+    const filters = { search: "nimman", propertyType: "house" as const, minPrice: 100, sort: "price_asc" as const, page: 2 }
     const params = filtersToParams(filters)
     expect(parseFilterParams(params)).toEqual(filters)
     expect(filtersToParams({ sort: "newest", page: 1 }).toString()).toBe("")
@@ -19,7 +19,7 @@ describe("filter URL params", () => {
   })
 
   it("counts active filters without sort and page", () => {
-    expect(countActiveFilters({ search: "x", city: "Pokhara", sort: "price_desc", page: 3 })).toBe(2)
+    expect(countActiveFilters({ search: "x", city: "Chiang Mai", sort: "price_desc", page: 3 })).toBe(2)
   })
 })
 
@@ -36,7 +36,7 @@ describe("getPageItems", () => {
 describe("format helpers", () => {
   it("formats THB prices with a monthly suffix for rent", () => {
     expect(formatPrice(15500, "rent")).toBe("฿15,500/month")
-    expect(formatPrice(10100000, "sale")).toBe("฿10,100,000")
+    expect(formatPrice(12900000, "sale")).toBe("฿12,900,000")
   })
   it("converts to the chosen display currency", () => {
     expect(formatPrice(100000, "sale", "USD")).toBe("$3,080")

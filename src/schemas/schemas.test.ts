@@ -10,9 +10,9 @@ const validProperty = {
   price: 1_000_000,
   listingType: "sale",
   propertyType: "house",
-  address: "Baneshwor",
-  city: "Kathmandu",
-  district: "Kathmandu",
+  address: "Sukhumvit Soi 24",
+  city: "Bangkok",
+  district: "Bangkok",
   bedrooms: 3,
   bathrooms: 2,
   areaSqm: 120,
@@ -42,7 +42,7 @@ describe("propertyFormSchema", () => {
 })
 
 describe("inquiryFormSchema", () => {
-  const valid = { name: "Sita", email: "sita@example.com", phone: "+977 98-41234567", message: "Is this still available?" }
+  const valid = { name: "Somchai", email: "somchai@example.com", phone: "+66 81-234-5678", message: "Is this still available?" }
 
   it("accepts a valid inquiry", () => {
     expect(inquiryFormSchema.safeParse(valid).success).toBe(true)
@@ -51,7 +51,7 @@ describe("inquiryFormSchema", () => {
   it.each([
     ["short name", { name: "S" }],
     ["bad email", { email: "not-an-email" }],
-    ["letters in phone", { phone: "98412abc" }],
+    ["letters in phone", { phone: "08123abc" }],
     ["phone too short", { phone: "12345" }],
     ["short message", { message: "Hi" }],
     ["long message", { message: "x".repeat(1001) }],

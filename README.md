@@ -1,6 +1,6 @@
 # House For All
 
-A real estate listing platform for Nepal: browse, search and save houses, apartments, condos, land and commercial spaces for sale or rent, contact agents, and manage listings from an agent dashboard and an admin panel.
+A real estate listing platform for Thailand: browse, search and save houses, apartments, condos, land and commercial spaces for sale or rent, contact agents, and manage listings from an agent dashboard and an admin panel.
 
 > **Demo app:** there is no backend. All data (listings, users, inquiries, favorites, uploaded photos) is fake demo data stored in your browser's `localStorage`, so changes survive page reloads but stay on your device.
 

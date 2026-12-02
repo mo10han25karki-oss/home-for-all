@@ -59,7 +59,7 @@ export default function PropertiesPage() {
 
   return (
     <div className="mx-auto w-full max-w-7xl space-y-6 px-4 py-8 sm:px-6 md:py-10">
-      <PageHeader title={title} description="Search active listings across Nepal." />
+      <PageHeader title={title} description="Search active listings across Thailand." />
 
       <div className="grid gap-8 lg:grid-cols-[280px_1fr]">
         <aside className="hidden lg:block" aria-label="Filters">

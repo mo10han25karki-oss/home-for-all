@@ -26,11 +26,11 @@ describe("PropertyCard", () => {
 
   it("shows the title, price, location, badges and specs", () => {
     renderWithProviders(<PropertyCard property={makeProperty()} />)
-    expect(screen.getByRole("heading", { name: /Modern 4BHK Family House/ })).toBeInTheDocument()
-    expect(screen.getByText("฿10,100,000")).toBeInTheDocument()
+    expect(screen.getByRole("heading", { name: /Modern 4-Bedroom Family House/ })).toBeInTheDocument()
+    expect(screen.getByText("฿12,900,000")).toBeInTheDocument()
     expect(screen.getByText("For sale")).toBeInTheDocument()
     expect(screen.getByText("Featured")).toBeInTheDocument()
-    expect(screen.getByText("Kathmandu")).toBeInTheDocument()
+    expect(screen.getByText("Bangkok")).toBeInTheDocument()
     expect(screen.getByText("230 m²")).toBeInTheDocument()
   })
 
@@ -58,6 +58,6 @@ describe("PropertyCard", () => {
 
   it("falls back to a placeholder when there is no photo", () => {
     renderWithProviders(<PropertyCard property={makeProperty({ images: [], primaryImage: null })} />)
-    expect(screen.getByRole("img", { name: /Modern 4BHK/ })).toBeInTheDocument()
+    expect(screen.getByRole("img", { name: /Modern 4-Bedroom/ })).toBeInTheDocument()
   })
 })

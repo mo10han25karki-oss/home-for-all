@@ -32,14 +32,14 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 md:py-28">
           <div className="max-w-2xl space-y-4">
             <p className="text-sm font-medium tracking-wide text-primary-foreground/80 uppercase">
-              Homes across Nepal
+              Homes across Thailand
             </p>
             <h1 className="text-4xl font-bold tracking-tight text-balance sm:text-5xl">
               Find a place that feels like home
             </h1>
             <p className="text-lg text-primary-foreground/85">
-              Browse houses, apartments, land and commercial spaces for sale and rent in Kathmandu,
-              Lalitpur, Bhaktapur, Pokhara and Chitwan.
+              Browse houses, apartments, land and commercial spaces for sale and rent in Bangkok,
+              Chiang Mai, Phuket, Pattaya and Hua Hin.
             </p>
           </div>
           <div className="mt-8 max-w-4xl">
@@ -161,7 +161,7 @@ function CallToAction() {
         <p className="max-w-xl text-primary-foreground/85">
           {isAgent
             ? "Publish your property in minutes and start receiving inquiries."
-            : "List your properties on House For All and reach buyers and tenants across Nepal."}
+            : "List your properties on House For All and reach buyers and tenants across Thailand."}
         </p>
       </div>
       <Link

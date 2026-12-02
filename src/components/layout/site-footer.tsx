@@ -33,7 +33,7 @@ export function SiteFooter() {
         <div className="space-y-3">
           <Logo />
           <p className="max-w-xs text-sm text-muted-foreground">
-            Find homes, apartments, land and commercial spaces for sale and rent across Nepal.
+            Find homes, apartments, land and commercial spaces for sale and rent across Thailand.
           </p>
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-2 text-sm">

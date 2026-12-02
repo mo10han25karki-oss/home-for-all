@@ -29,7 +29,7 @@ export default function DashboardOverviewPage() {
   return (
     <div className="space-y-8">
       <PageHeader
-        title={`Namaste, ${user?.fullName.split(" ")[0] ?? "there"}`}
+        title={`Sawasdee, ${user?.fullName.split(" ")[0] ?? "there"}`}
         description="Here's how your listings are doing."
         actions={
           <Link to="/dashboard/properties/new" className={buttonVariants()}>

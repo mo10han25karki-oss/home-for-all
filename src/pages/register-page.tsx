@@ -42,7 +42,7 @@ export default function RegisterPage() {
             <FieldGroup>
               <TextField id="fullName" label="Full name" autoComplete="name" error={errors.fullName?.message} {...form.register("fullName")} />
               <TextField id="email" label="Email" type="email" autoComplete="email" error={errors.email?.message} {...form.register("email")} />
-              <TextField id="phone" label="Phone" type="tel" autoComplete="tel" placeholder="+977 98XXXXXXXX" error={errors.phone?.message} {...form.register("phone")} />
+              <TextField id="phone" label="Phone" type="tel" autoComplete="tel" placeholder="+66 8X XXX XXXX" error={errors.phone?.message} {...form.register("phone")} />
               <TextField
                 id="password"
                 label="Password"

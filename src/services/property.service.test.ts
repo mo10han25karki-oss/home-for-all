@@ -24,14 +24,14 @@ vi.mock("@/lib/mock-db", async (importOriginal) => {
 const activeSeed = seedProperties.filter((property) => property.status === "active")
 
 const validInput: PropertyFormValues = {
-  title: "Test house in Patan",
-  description: "A lovely test house close to Patan Durbar Square.",
+  title: "Test house in Thonglor",
+  description: "A lovely test house close to BTS Thong Lo.",
   price: 25_000_000,
   listingType: "sale",
   propertyType: "house",
-  address: "Mangal Bazaar",
-  city: "Lalitpur",
-  district: "Lalitpur",
+  address: "Sukhumvit Soi 55",
+  city: "Bangkok",
+  district: "Bangkok",
   bedrooms: 3,
   bathrooms: 2,
   areaSqm: 150,
@@ -45,18 +45,18 @@ async function expectApiError(promise: Promise<unknown>, code: ApiError["code"])
 
 describe("applyPropertyFilters", () => {
   it("searches title, address, city and district case-insensitively", () => {
-    const result = applyPropertyFilters(activeSeed, { search: "LAKESIDE" })
+    const result = applyPropertyFilters(activeSeed, { search: "NIMMAN" })
     expect(result.length).toBeGreaterThan(0)
-    expect(result.every((p) => `${p.title} ${p.address}`.toLowerCase().includes("lakeside"))).toBe(true)
+    expect(result.every((p) => `${p.title} ${p.address}`.toLowerCase().includes("nimman"))).toBe(true)
 
-    const byDistrict = applyPropertyFilters(activeSeed, { search: "kaski" })
-    expect(byDistrict.every((p) => p.district === "Kaski")).toBe(true)
+    const byDistrict = applyPropertyFilters(activeSeed, { search: "chon buri" })
+    expect(byDistrict.every((p) => p.district === "Chon Buri")).toBe(true)
   })
 
   it("filters by city, type and listing type", () => {
-    const result = applyPropertyFilters(activeSeed, { city: "pokhara", listingType: "rent" })
+    const result = applyPropertyFilters(activeSeed, { city: "chiang mai", listingType: "rent" })
     expect(result.length).toBeGreaterThan(0)
-    expect(result.every((p) => p.city === "Pokhara" && p.listingType === "rent")).toBe(true)
+    expect(result.every((p) => p.city === "Chiang Mai" && p.listingType === "rent")).toBe(true)
 
     const land = applyPropertyFilters(activeSeed, { propertyType: "land" })
     expect(land.every((p) => p.propertyType === "land")).toBe(true)
